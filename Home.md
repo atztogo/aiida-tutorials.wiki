@@ -50,3 +50,18 @@ A solution: Add a line
 ```
 pw_dict['SYSTEM']['ecutwfc'] = 20
 ```
+
+## Known problems of Sec. 3 with combination-1
+
+## Known problems of Sec. 4 with combination-1
+
+## Known problems of Sec. 5 with combination-1
+
+## Known problems of Sec. 6 with combination-1
+
+## Known problems of Sec. 7 with combination-1
+
+## Known problems of Sec. 8 with combination-1
+
+## Known problems of Sec. 9 with combination-1
+
