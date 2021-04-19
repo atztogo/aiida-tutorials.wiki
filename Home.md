@@ -17,3 +17,16 @@ From https://github.com/aiidateam/aiida-core/issues/4797, maybe the following is
 ```
 pymatgen>=2019.7.2,<=2022.02.03,!=2019.9.7
 ```
+
+### Xcrysden is not installed
+
+A solution: Remove document related to Xcrysden.
+
+### The sentence below may not be understood without code snippet by beginners.
+
+Modify the python dictionary pw_dict so that the wave-function cutoff is now set to 20 Ry.
+
+A solution: Add a line
+```
+pw_dict['SYSTEM']['ecutwfc'] = 20
+```
