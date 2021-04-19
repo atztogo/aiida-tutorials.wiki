@@ -10,7 +10,16 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
 * https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.03.18-qe.html
 
-## Known problems of combination-1
+## Known problems of Sec. 1 with combination-1
+
+### We will not use AWS.
+### Windows setup
+
+## Known problems of Sec. 2 with combination-1
+
+### The sentence below will be updated.
+
+`notes on how to open the pdf on AWS`
 
 ### Pymatgen doesn't work.
 
