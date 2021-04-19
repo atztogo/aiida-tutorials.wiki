@@ -5,6 +5,9 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 * http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 * http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
 
+# Windows SSH client
+To access the linux system in the virtual machine, we need an SSH client. For macOS and linux users, the unix-terminals are built in their systems. But Windows users have to prepare it. Unfortunately I don't use Windows, it's difficult for me to choose the best one. So if somebody is familiar with Windows SSH client, I appreciate your help in testing and documenting on Windows SSH client. Otherwise we will maybe prepare documentation to recommend WSL or WSL2.
+
 # Quantum mobile
 We are considering using the following release of Quantum mobile.
 https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.03.18-qe.html
