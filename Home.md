@@ -5,6 +5,15 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 * http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 * http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
 
+# Quantum mobile
+We are considering using the following release of Quantum mobile.
+https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.03.18-qe.html
+or
+https://quantum-mobile.readthedocs.io/en/latest/releases/versions/20.11.2a.html
+21.03.18-qe is made for QE (quantum espresso) workshop. But I guess this is fine for the above tutorial material. In addition, AiiDA v1.5.2 is the same one as that I currently use for my daily research.
+20.11.2a contains an AiiDA a little bit older than that in 21.03.18-qe, but I think this version has no difference from AiiDA v1.5.2 to perform the tutorial material.
+If these Quantum mobile releases are not suitable, we will create a virtual machine following the procedure https://quantum-mobile.readthedocs.io/en/latest/developers/customize.html.
+
 # Hands-on environment of combination-1
 
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
