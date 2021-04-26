@@ -71,7 +71,13 @@ pw_dict['SYSTEM']['ecutwfc'] = 20
 ```
 
 ### Importing AiiDA database may fail behind proxy
-1. Use wget to download with proxy setting.
+1. Write `~/.wgetrc`
+```
+$ cat ~/.wgetrc
+http_proxy=http://your.proxy.server:8888/
+https_proxy=https://your.proxy.server:8888/
+```
+2. Download the file and import it
 ```
 % wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 % verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
