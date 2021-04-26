@@ -57,12 +57,6 @@ From https://github.com/aiidateam/aiida-core/issues/4797, maybe the following is
 pymatgen>=2019.7.2,<=2022.02.03,!=2019.9.7
 ```
 
-### `Int(6)` may be better than `pk=4`. 
-`pk=4` is not a unique identifier, which may confuse participants. Replacing by `Int(6)` will not break the logic of the documentation.
-```
-builder.x = load_node(pk=4)
-```
-
 ### Xcrysden is not installed
 
 A solution: Remove document related to Xcrysden.
