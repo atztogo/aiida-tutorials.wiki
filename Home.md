@@ -70,6 +70,13 @@ A solution: Add a line
 pw_dict['SYSTEM']['ecutwfc'] = 20
 ```
 
+### Importing AiiDA database may fail behind proxy
+1. Use wget to download with proxy setting.
+```
+% wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+% verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
+```
+
 ## Known problems of Sec. 3 with combination-1
 
 ## Known problems of Sec. 4 with combination-1
