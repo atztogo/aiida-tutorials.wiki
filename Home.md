@@ -50,8 +50,14 @@ Host aiidatutorial
 
 A solution
 ```
-pip install "pymatgen==2019.7.2"
+% pip install "pymatgen==2019.7.2"
 ```
+pip would not work behind proxy. In this case
+```
+% export https_proxy=your.proxy.server:8888
+% pip install "pymatgen==2019.7.2"
+```
+
 From https://github.com/aiidateam/aiida-core/issues/4797, maybe the following is better?
 ```
 pymatgen>=2019.7.2,<=2022.02.03,!=2019.9.7
