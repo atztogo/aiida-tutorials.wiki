@@ -57,9 +57,9 @@ From https://github.com/aiidateam/aiida-core/issues/4797, maybe the following is
 pymatgen>=2019.7.2,<=2022.02.03,!=2019.9.7
 ```
 
-### Xcrysden is not installed
+### Port forwading of Xcrysden doesn't work on macOS & Xquartz
 
-A solution: Remove document related to Xcrysden.
+But this works on Quantum Mobile visual virtual machine.
 
 ### The sentence below may not be understood without code snippet by beginners.
 
