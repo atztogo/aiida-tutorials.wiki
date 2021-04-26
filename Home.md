@@ -24,6 +24,19 @@ If these Quantum mobile releases are not suitable, we will create a virtual mach
 
 ## Known problems of Sec. 1 with combination-1
 
+`~/.ssh/config` should be modified as follows,
+```
+Host aiidatutorial
+    Hostname 127.0.0.1
+    Port 2222
+    User max
+    ForwardX11 yes
+    ForwardX11Trusted yes
+    LocalForward 8888 localhost:8888
+    LocalForward 5000 localhost:5000
+    ServerAliveInterval 120
+```
+
 ### We will not use AWS.
 ### Windows setup
 
