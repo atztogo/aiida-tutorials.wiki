@@ -88,6 +88,10 @@ https_proxy=https://your.proxy.server:8888/
 ```
 
 ## Known problems of Sec. 3 with combination-1
+### Section 3.4.1, the following command shows nothing.
+```
+% verdi data structure list
+```
 
 ## Known problems of Sec. 4 with combination-1
 
