@@ -92,6 +92,11 @@ https_proxy=https://your.proxy.server:8888/
 ```
 % verdi data structure list
 ```
+Si structure doesn't exist in database. This can be imported from cod (Crystallography Open Database) by
+```
+wget http://crystallography.net/cod/9008565.cif
+verdi data structure import ase 9008565.cif
+```
 
 ## Known problems of Sec. 4 with combination-1
 
