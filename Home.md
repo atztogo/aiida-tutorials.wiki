@@ -109,10 +109,6 @@ structure.store()
 
 Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
 
-### Section 3.6, energy of Si8
-
-It seems energy written in this section is for the primitive cell (2 atoms). The crystal structure imported above in this wiki is that of the conventional unit cell (8 atoms), so the energy result is about 4 times different, which should be about -1242.141344879.
-
 ## Known problems of Sec. 4 with combination-1
 
 ## Known problems of Sec. 5 with combination-1
