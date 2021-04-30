@@ -98,6 +98,12 @@ Si structure doesn't exist in database. This can be imported from cod (Crystallo
 % verdi data structure import ase 9008565.cif
 ```
 
+### Section 3.4.5, status of calculation when daemon is not started
+
+"If the daemon is not running, the calculation will remain in the NEW state until you start the daemon."
+
+Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
+
 ## Known problems of Sec. 4 with combination-1
 
 ## Known problems of Sec. 5 with combination-1
