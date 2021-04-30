@@ -56,11 +56,6 @@ pip would not work behind proxy. In this case
 % pip install "pymatgen==2019.7.2"
 ```
 
-From https://github.com/aiidateam/aiida-core/issues/4797, maybe the following is better?
-```
-pymatgen>=2019.7.2,<=2022.02.03,!=2019.9.7
-```
-
 ### Port forwading of Xcrysden doesn't work on macOS & Xquartz
 
 But this works on Quantum Mobile visual virtual machine.
