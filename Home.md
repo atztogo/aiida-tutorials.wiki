@@ -92,10 +92,15 @@ https_proxy=https://your.proxy.server:8888/
 ```
 % verdi data structure list
 ```
-Si structure doesn't exist in database. This can be imported from cod (Crystallography Open Database) by
+If Si structure doesn't exist in database, it means the step "Defining a structure and storing it in the database" was forgotten to be performed in Sec. 2.3.4.2, which is
+
 ```
-% wget http://crystallography.net/cod/9008565.cif
-% verdi data structure import ase 9008565.cif
+alat = 5.4
+unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
+structure = StructureData(cell=unit_cell)
+structure.append_atom(position=(alat/4., alat/4., alat/4.), symbols="Si")
+structure.append_atom(position=(0., 0., 0.), symbols="Si")
+structure.store()
 ```
 
 ### Section 3.4.5, status of calculation when daemon is not started
