@@ -146,6 +146,17 @@ $ verdi group delete --clear my_group
 /home/max/codes/aiida-core/aiida/cmdline/commands/cmd_group.py:114: AiidaDeprecationWarning: `--clear` is deprecated and no longer has any effect.
 ```
 
+### Section 4.3.1.3, `get_json_compatible_queryhelp()` is deprecated.
+
+Instead of
+```python
+generate_query_graph(qb.get_json_compatible_queryhelp(), 'query1.png')
+```
+use
+```python
+generate_query_graph(qb.queryhelp, 'query1.png')
+```
+
 ## Known problems of Sec. 5 with combination-1
 
 ## Known problems of Sec. 6 with combination-1
