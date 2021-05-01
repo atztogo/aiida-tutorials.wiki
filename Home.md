@@ -56,13 +56,13 @@ Host aiidatutorial
 ### Pymatgen doesn't work.
 
 A solution
-```
-% pip install "pymatgen==2019.7.2"
+```shell
+$ pip install "pymatgen==2019.7.2"
 ```
 pip would not work behind proxy. In this case
-```
-% export https_proxy=your.proxy.server:8888
-% pip install "pymatgen==2019.7.2"
+```shell
+$ export https_proxy=your.proxy.server:8888
+$ pip install "pymatgen==2019.7.2"
 ```
 
 ### Port forwading of Xcrysden doesn't work on macOS & Xquartz
@@ -74,31 +74,31 @@ But this works on Quantum Mobile visual virtual machine.
 Modify the python dictionary pw_dict so that the wave-function cutoff is now set to 20 Ry.
 
 A solution: Add a line
-```
+```python
 pw_dict['SYSTEM']['ecutwfc'] = 20
 ```
 
 ### Importing AiiDA database may fail behind proxy
 1. Write `~/.wgetrc`
-```
+```shell
 $ cat ~/.wgetrc
 http_proxy=http://your.proxy.server:8888/
 https_proxy=https://your.proxy.server:8888/
 ```
 2. Download the file and import it
-```
-% wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
-% verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
+```shell
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
 ## Known problems of Sec. 3 with combination-1
 ### Section 3.4.1, the following command shows nothing.
-```
-% verdi data structure list
+```shell
+$ verdi data structure list
 ```
 If Si structure doesn't exist in database, it means the step "Defining a structure and storing it in the database" was forgotten to be performed in Sec. 2.3.4.2, which is
 
-```
+```python
 alat = 5.4
 unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
 structure = StructureData(cell=unit_cell)
@@ -116,7 +116,7 @@ Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
 ## Known problems of Sec. 4 with combination-2
 
 ```shell
-% verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ********************************************************************************
 |                                                                              |
 |                             DEPRECATION WARNING!                             |
@@ -127,7 +127,14 @@ Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
 
 This is because AiiDA v1.6.1.
 ```shell
-% verdi archive import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi archive import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+```
+
+### Section 4.1.2, the following command shows warning.
+
+```shell
+$ verdi group delete --clear my_group
+/home/max/codes/aiida-core/aiida/cmdline/commands/cmd_group.py:114: AiidaDeprecationWarning: `--clear` is deprecated and no longer has any effect.
 ```
 
 ## Known problems of Sec. 5 with combination-1
