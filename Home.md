@@ -115,8 +115,8 @@ Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
 
 ## Known problems of Sec. 4 with combination-2
 
-```
-verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+```shell
+% verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ********************************************************************************
 |                                                                              |
 |                             DEPRECATION WARNING!                             |
@@ -126,7 +126,7 @@ verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/mar
 ```
 
 This is because AiiDA v1.6.1.
-```bash
+```shell
 % verdi archive import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
