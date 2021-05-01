@@ -125,6 +125,11 @@ verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/mar
 ********************************************************************************
 ```
 
+This is because AiiDA v1.6.1.
+```
+verdi archive import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+```
+
 ## Known problems of Sec. 5 with combination-1
 
 ## Known problems of Sec. 6 with combination-1
