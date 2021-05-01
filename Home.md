@@ -96,7 +96,7 @@ https_proxy=https://your.proxy.server:8888/
 ```
 2. Download the file and import it
 ```shell
-$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ wget verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 $ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
@@ -136,7 +136,7 @@ $ verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/m
 
 This is because AiiDA v1.6.1.
 ```shell
-$ verdi archive import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi archive import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
 ### Section 4.1.2, the following command shows warning.
@@ -155,6 +155,15 @@ generate_query_graph(qb.get_json_compatible_queryhelp(), 'query1.png')
 use
 ```python
 generate_query_graph(qb.queryhelp, 'query1.png')
+```
+
+### Section 4.3.1.3, SSSP may not be imported if data profile is used.
+
+Import SSSP pseudopotentials following Section 2.3.4.4.
+```shell
+$ mkdir sssp_pseudos
+$ wget 'https://archive.materialscloud.org/record/file?filename=SSSP_1.1_PBE_efficiency.tar.gz&record_id=23&file_id=d2ce4186-bf76-4e05-8b39-444b4da30273' -O SSSP_1.1_PBE_efficiency.tar.gz
+$ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
 ```
 
 ## Known problems of Sec. 5 with combination-1
