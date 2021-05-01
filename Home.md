@@ -164,6 +164,7 @@ Import SSSP pseudopotentials following Section 2.3.4.4.
 $ mkdir sssp_pseudos
 $ wget 'https://archive.materialscloud.org/record/file?filename=SSSP_1.1_PBE_efficiency.tar.gz&record_id=23&file_id=d2ce4186-bf76-4e05-8b39-444b4da30273' -O SSSP_1.1_PBE_efficiency.tar.gz
 $ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
+$ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 ```
 
 ## Known problems of Sec. 5 with combination-1
