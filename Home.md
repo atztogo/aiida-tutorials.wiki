@@ -31,7 +31,13 @@ If this Quantum mobile release is not suitable, we will create a virtual machine
 
 ## Known problems of Sec. 1 with combination-1
 
-### 
+### Login to quantum mobile
+
+Because we use Quantum Mobile, we don't need SSH keys. We can login to Quantum mobile by
+```shell
+$ ssh max@127.0.0.1 -p 2222
+```
+where the password is `moritz`.
 
 ### .ssh/config
 `~/.ssh/config` should be modified as follows,
