@@ -15,10 +15,19 @@ https://quantum-mobile.readthedocs.io/en/latest/releases/versions/16.04.21a.html
 
 If this Quantum mobile release is not suitable, we will create a virtual machine following the procedure https://quantum-mobile.readthedocs.io/en/latest/developers/customize.html.
 
-# Hands-on environment of combination-1
+# Hands-on environment
+
+## combination-1
 
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
 * https://quantum-mobile.readthedocs.io/en/latest/releases/versions/16.04.21a.html
+
+## combination-2
+
+* https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
+* https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.05.1.html
+
+# Known problems
 
 ## Known problems of Sec. 1 with combination-1
 
@@ -104,7 +113,17 @@ structure.store()
 
 Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
 
-## Known problems of Sec. 4 with combination-1
+## Known problems of Sec. 4 with combination-2
+
+```
+verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+********************************************************************************
+|                                                                              |
+|                             DEPRECATION WARNING!                             |
+| This command has been deprecated. Please use 'verdi archive import' instead. |
+|                                                                              |
+********************************************************************************
+```
 
 ## Known problems of Sec. 5 with combination-1
 
