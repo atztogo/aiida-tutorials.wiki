@@ -174,10 +174,6 @@ $ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 Probably following will not work behind proxy without proper network setting.
 `results = cod.query(id='1526655')`
 
-The proxy setting for ssh is found at
-https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/ssh.html#how-to-ssh-proxy
-This has to be done in the virtual machine.
-
 ## Known problems of Sec. 6 with combination-1
 
 ## Known problems of Sec. 7 with combination-1
