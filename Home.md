@@ -171,9 +171,23 @@ $ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 
 ### Sec. 5.3 cod.query may not work behind proxy
 
-Probably following will not work behind proxy without proper network setting.
-`results = cod.query(id='1526655')`
-
+If following python code snippet does not work,
+```python
+results = cod.query(id='1526655')
+structure = results[0].get_aiida_structure()
+```
+downloading the cif file from COD using wget,
+```shell
+$ wget -O 1526655.cif "http://www.crystallography.net/cod/1526655.cif?CODSESSION=se3b46m07aa2uff7uoip7mq6rp"
+```
+then import it into `StructureData` via pymatgen: 
+```python
+from pymatgen.io.cif import CifParser
+parser = CifParser("1526655.cif")
+pymatgen_structure = parser.get_structures(primitive=False)[0]
+structure = StructureData()
+structure.set_pymatgen(pymatgen_structure)
+```
 ## Known problems of Sec. 6 with combination-1
 
 ## Known problems of Sec. 7 with combination-1
