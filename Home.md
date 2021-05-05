@@ -167,7 +167,12 @@ $ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
 $ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 ```
 
-## Known problems of Sec. 5 with combination-1
+## Known problems of Sec. 5 with combination-2
+
+### Sec. 5.3 cod.query may not work behind proxy
+
+Probably following will not work behind proxy without proper network setting.
+`results = cod.query(id='1526655')`
 
 ## Known problems of Sec. 6 with combination-1
 
