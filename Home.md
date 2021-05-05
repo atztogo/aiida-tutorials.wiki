@@ -188,6 +188,13 @@ pymatgen_structure = parser.get_structures(primitive=False)[0]
 structure = StructureData()
 structure.set_pymatgen(pymatgen_structure)
 ```
+
+### Sec. 5.3 `calcfuncion` can be undefined.
+
+To add `@calcfunction` to `rescale.py`, `calcfunction` has to be imported, otherwise `NameError: name 'calcfunction' is not defined`.
+```python
+from aiida.engine import calcfunction
+```
 ## Known problems of Sec. 6 with combination-1
 
 ## Known problems of Sec. 7 with combination-1
