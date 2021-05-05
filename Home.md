@@ -176,6 +176,7 @@ Probably following will not work behind proxy without proper network setting.
 
 The proxy setting for ssh is found at
 https://aiida.readthedocs.io/projects/aiida-core/en/latest/howto/ssh.html#how-to-ssh-proxy
+This has to be done in the virtual machine.
 
 ## Known problems of Sec. 6 with combination-1
 
