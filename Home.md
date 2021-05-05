@@ -189,7 +189,12 @@ structure = StructureData()
 structure.set_pymatgen(pymatgen_structure)
 ```
 
-### Sec. 5.3 `calcfuncion` can be undefined.
+### Sec. 5.3 `rescale` method can raise `NameError`.
+
+The following line can raise `NameError` if `calcfunction` is not imported.
+```python
+rescaled_structures = [rescale(initial_structure, Float(factor)) for factor in (0.98, 0.99, 1.0, 1.1, 1.2)]
+```
 
 To add `@calcfunction` to `rescale.py`, `calcfunction` has to be imported, otherwise `NameError: name 'calcfunction' is not defined`.
 ```python
