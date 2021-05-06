@@ -5,7 +5,7 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 * http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 * http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
 
-# Hands-on environment
+# Hands-on materials
 
 We will use the following materials:
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
