@@ -5,56 +5,17 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 * http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 * http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
 
-# Windows SSH client
-To access the linux system in the virtual machine, we need an SSH client. For macOS and linux users, the unix-terminals are built in their systems. But Windows users have to prepare it. Unfortunately I don't use Windows, it's difficult for me to choose the best one. So if somebody is familiar with Windows SSH client, I appreciate your help in testing and documenting on Windows SSH client. Otherwise we will maybe prepare documentation to recommend WSL or WSL2.
-
-# Quantum mobile
-We are considering using the following release of Quantum mobile:
-
-https://quantum-mobile.readthedocs.io/en/latest/releases/versions/16.04.21a.html
-
-If this Quantum mobile release is not suitable, we will create a virtual machine following the procedure https://quantum-mobile.readthedocs.io/en/latest/developers/customize.html.
-
 # Hands-on environment
 
-## combination-1
-
-* https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
-* https://quantum-mobile.readthedocs.io/en/latest/releases/versions/16.04.21a.html
-
-## combination-2
-
+We will use the following materials:
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
 * https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.05.1.html
 
-# Known problems
+# Known problems of the tutorial material above
 
-## Known problems of Sec. 1 with combination-1
+## Known problems of Sec. 1
 
-### Login to quantum mobile
-
-Because we use Quantum Mobile, we don't need SSH keys. We can login to Quantum mobile by
-```shell
-$ ssh max@127.0.0.1 -p 2222
-```
-where the password is `moritz`.
-
-### .ssh/config
-`~/.ssh/config` should be modified as follows,
-```
-Host aiidatutorial
-    Hostname 127.0.0.1
-    Port 2222
-    User max
-    ForwardX11 yes
-    ForwardX11Trusted yes
-    LocalForward 8888 localhost:8888
-    LocalForward 5000 localhost:5000
-    ServerAliveInterval 120
-```
-
-### We will not use AWS.
-### Windows setup
+Please skip Sec. 1 and read https://atztogo.github.io/AiiDA-tutorial-Japan-2021-Spring/quantum-mobile-setup.html.
 
 ## Known problems of Sec. 2 with combination-1
 
