@@ -15,10 +15,9 @@ We will use the following materials:
 
 ## Known problems of Sec. 1
 
-Please skip Sec. 1 and read https://atztogo.github.io/AiiDA-tutorial-Japan-2021-Spring/quantum-mobile-setup.html.
+Please skip Sec. 1 and instead read https://atztogo.github.io/AiiDA-tutorial-Japan-2021-Spring/quantum-mobile-setup.html.
 
-## Known problems of Sec. 2 with combination-1
-
+## Known problems of Sec. 2
 ### The sentence below will be updated.
 
 `notes on how to open the pdf on AWS`
@@ -61,7 +60,7 @@ $ wget verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5
 $ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
-## Known problems of Sec. 3 with combination-1
+## Known problems of Sec. 3
 ### Section 3.4.1, the following command shows nothing.
 ```shell
 $ verdi data structure list
@@ -81,9 +80,9 @@ structure.store()
 
 "If the daemon is not running, the calculation will remain in the NEW state until you start the daemon."
 
-Not "NEW". The correct status is "Created" for aiida-core v1.5.2.
+Not "NEW". The correct status is "Created" for aiida-core v1.5.2 or later versions.
 
-## Known problems of Sec. 4 with combination-2
+## Known problems of Sec. 4
 
 ```shell
 $ verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
@@ -128,8 +127,7 @@ $ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
 $ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 ```
 
-## Known problems of Sec. 5 with combination-2
-
+## Known problems of Sec. 5
 ### Sec. 5.3 cod.query may not work behind proxy
 
 If following python code snippet does not work,
