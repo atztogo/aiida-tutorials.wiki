@@ -142,7 +142,7 @@ structure = results[0].get_aiida_structure()
 ```
 downloading the cif file from COD using wget,
 ```shell
-$ wget -O 1526655.cif "http://www.crystallography.net/cod/1526655.cif?CODSESSION=se3b46m07aa2uff7uoip7mq6rp"
+$ wget "http://www.crystallography.net/cod/1526655.cif"
 ```
 then import it into `StructureData` via pymatgen: 
 ```python
@@ -166,6 +166,25 @@ from aiida.engine import calcfunction
 ```
 ## Known problems of Sec. 6
 
+Behind proxy, `CodDbImporter` doesn't work. Instead download cif files:
+```shell
+$ http://www.crystallography.net/cod/1000043.cif
+$ http://www.crystallography.net/cod/9008997.cif
+$ http://www.crystallography.net/cod/9008845.cif
+```
+then import them
+```python
+def import_cod_cif(filename):
+    from pymatgen.io.cif import CifParser
+    parser = CifParser(filename)
+    pymatgen_structure = parser.get_structures(primitive=False)[0]
+    structure = DataFactory('structure')()
+    structure.set_pymatgen(pymatgen_structure)
+    structure.store()
+    return structure
+
+print([import_code_cif(fname) for fname in ["1000043.cif", "9008997.cif", "9008845.cif"])
+```
 ## Known problems of Sec. 7
 
 ## Known problems of Sec. 8
