@@ -11,6 +11,12 @@ We will use the following materials:
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
 * https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.05.1.html
 
+# Quick setup to run Sec.5 and later
+
+```
+% verdi quicksetup
+```
+
 # Known problems of the tutorial material above (2020_Intro_Week)
 
 ## Known problems of Sec. 1
