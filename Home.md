@@ -18,6 +18,7 @@ How to setup Quantum mobile is found here,
 
 # Quick setup to run Sec.5 and later
 
+## In command line
 ```
 $ verdi quicksetup
 $ verdi profile setdefault quicksetup
@@ -28,7 +29,8 @@ $ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9
 $ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
-Creation of Si primitive cell structure in `verdi shell`.
+## In `verdi shell`
+Store Si primitive cell structure in `verdi shell`.
 ```python
 alat = 5.4
 unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
@@ -36,6 +38,13 @@ structure = StructureData(cell=unit_cell)
 structure.append_atom(position=(alat/4., alat/4., alat/4.), symbols="Si")
 structure.append_atom(position=(0., 0., 0.), symbols="Si")
 structure.store()
+```
+
+2x2x2 k-point mesh in `verdi shell`.
+```
+KpointsData = DataFactory('array.kpoints')
+kpoints = KpointsData()
+kpoints.set_kpoints_mesh([2, 2, 2])
 ```
 
 # Known problems of the tutorial material above (2020_Intro_Week)
