@@ -16,42 +16,6 @@ Quantum mobile can be downloaded at
 How to setup Quantum mobile is found here,
 * https://atztogo.github.io/AiiDA-tutorial-Japan-2021-Spring/quantum-mobile-setup.html
 
-# Quick setup to run Sec.5 and later
-
-## In command line
-Note that using wget behind proxy, proxy setting in .wgetrc is necessary.
-```
-$ verdi quicksetup
-$ verdi profile setdefault quicksetup
-$ verdi computer setup -L tutor -H localhost -T local -S direct -w `echo $PWD/work` -n
-$ verdi computer configure local tutor --safe-interval 5 -n
-$ verdi code setup -L add --on-computer --computer=tutor -P arithmetic.add --remote-abs-path=/bin/bash -n
-$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
-$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
-$ mkdir sssp_pseudos
-$ wget http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
-$ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
-$ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
-```
-
-## In `verdi shell`
-Store Si primitive cell structure in `verdi shell`.
-```python
-alat = 5.4
-unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
-structure = StructureData(cell=unit_cell)
-structure.append_atom(position=(alat/4., alat/4., alat/4.), symbols="Si")
-structure.append_atom(position=(0., 0., 0.), symbols="Si")
-structure.store()
-```
-
-2x2x2 k-point mesh in `verdi shell`.
-```
-KpointsData = DataFactory('array.kpoints')
-kpoints = KpointsData()
-kpoints.set_kpoints_mesh([2, 2, 2])
-```
-
 # Known problems of the tutorial material above (2020_Intro_Week)
 
 ## Known problems of Sec. 1
@@ -207,4 +171,42 @@ from aiida.engine import calcfunction
 ## Known problems of Sec. 8 with combination-1
 
 ## Known problems of Sec. 9 with combination-1
+
+
+# Quick setup to run Sec.5 and later
+
+## In command line
+Note that using wget behind proxy, proxy setting in .wgetrc is necessary.
+```shell
+$ verdi quicksetup
+$ verdi profile setdefault quicksetup
+$ verdi computer setup -L tutor -H localhost -T local -S direct -w `echo $PWD/work` -n
+$ verdi computer configure local tutor --safe-interval 5 -n
+$ verdi code setup -L add --on-computer --computer=tutor -P arithmetic.add --remote-abs-path=/bin/bash -n
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ mkdir sssp_pseudos
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
+$ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
+$ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
+```
+
+## In `verdi shell`
+Store Si primitive cell structure in `verdi shell`.
+```python
+alat = 5.4
+unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
+structure = StructureData(cell=unit_cell)
+structure.append_atom(position=(alat/4., alat/4., alat/4.), symbols="Si")
+structure.append_atom(position=(0., 0., 0.), symbols="Si")
+structure.store()
+```
+
+2x2x2 k-point mesh in `verdi shell`.
+```
+KpointsData = DataFactory('array.kpoints')
+kpoints = KpointsData()
+kpoints.set_kpoints_mesh([2, 2, 2])
+```
+
 
