@@ -26,6 +26,10 @@ $ verdi computer setup -L tutor -H localhost -T local -S direct -w `echo $PWD/wo
 $ verdi computer configure local tutor --safe-interval 5 -n
 $ verdi code setup -L add --on-computer --computer=tutor -P arithmetic.add --remote-abs-path=/bin/bash -n
 $ verdi import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida  # For usual network
+$ mkdir sssp_pseudos
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz  # Behind proxy, proxy setting in .wgetrc is necessary.
+$ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
+$ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
 ```
 
 Behind proxy,
