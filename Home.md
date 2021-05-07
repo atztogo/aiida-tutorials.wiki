@@ -224,3 +224,21 @@ shebang: "#!/bin/bash"
 prepend_text: " "
 append_text: " "
 ```
+
+```shell
+$ verdi computer setup --config computer.yml
+$ verdi computer configure local localhost
+```
+
+`code.yml`
+```yaml
+---
+label: "qe-6.5-pw"
+description: "quantum_espresso v6.5"
+input_plugin: "quantumespresso.pw"
+on_computer: true
+remote_abs_path: "/usr/local/bin/pw.x"
+computer: "localhost"
+prepend_text: "ulimit -s unlimited"
+append_text: " "
+```
