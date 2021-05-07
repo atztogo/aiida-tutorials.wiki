@@ -19,23 +19,19 @@ How to setup Quantum mobile is found here,
 # Quick setup to run Sec.5 and later
 
 ## In command line
+Note that using wget behind proxy, proxy setting in .wgetrc is necessary.
 ```
 $ verdi quicksetup
 $ verdi profile setdefault quicksetup
 $ verdi computer setup -L tutor -H localhost -T local -S direct -w `echo $PWD/work` -n
 $ verdi computer configure local tutor --safe-interval 5 -n
 $ verdi code setup -L add --on-computer --computer=tutor -P arithmetic.add --remote-abs-path=/bin/bash -n
-$ verdi import http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida  # For usual network
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 $ mkdir sssp_pseudos
-$ wget http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz  # Behind proxy, proxy setting in .wgetrc is necessary.
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/SSSP_1.1_PBE_efficiency.tar.gz
 $ tar -C sssp_pseudos -zxvf SSSP_1.1_PBE_efficiency.tar.gz
 $ verdi data upf uploadfamily sssp_pseudos 'SSSP' 'SSSP pseudopotential library'
-```
-
-Behind proxy,
-```
-$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida  # proxy setting in .wgetrc may be necessary.
-$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
 ## In `verdi shell`
