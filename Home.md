@@ -164,13 +164,13 @@ To add `@calcfunction` to `rescale.py`, `calcfunction` has to be imported, other
 ```python
 from aiida.engine import calcfunction
 ```
-## Known problems of Sec. 6 with combination-1
+## Known problems of Sec. 6
 
-## Known problems of Sec. 7 with combination-1
+## Known problems of Sec. 7
 
-## Known problems of Sec. 8 with combination-1
+## Known problems of Sec. 8
 
-## Known problems of Sec. 9 with combination-1
+## Known problems of Sec. 9
 
 
 # Quick setup to run Sec.5 and later
