@@ -168,9 +168,9 @@ from aiida.engine import calcfunction
 
 Behind proxy, `CodDbImporter` doesn't work. Instead download cif files:
 ```shell
-$ http://www.crystallography.net/cod/1000043.cif
-$ http://www.crystallography.net/cod/9008997.cif
-$ http://www.crystallography.net/cod/9008845.cif
+$ wget http://www.crystallography.net/cod/1000043.cif
+$ wget http://www.crystallography.net/cod/9008997.cif
+$ wget http://www.crystallography.net/cod/9008845.cif
 ```
 then import them
 ```python
