@@ -19,7 +19,13 @@ How to setup Quantum mobile is found here,
 # Quick setup to run Sec.5 and later
 
 ```
-% verdi quicksetup
+$ verdi quicksetup
+$ verdi profile setdefault quicksetup
+$ verdi computer setup -L tutor -H localhost -T local -S direct -w `echo $PWD/work` -n
+$ verdi computer configure local tutor --safe-interval 5 -n
+$ verdi code setup -L add --on-computer --computer=tutor -P arithmetic.add --remote-abs-path=/bin/bash -n
+$ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9.aiida  # proxy setting in .wgetrc may be necessary.
+$ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
 # Known problems of the tutorial material above (2020_Intro_Week)
