@@ -28,6 +28,16 @@ $ wget http://phonondb.mtl.kyoto-u.ac.jp/aiida_tutorial_2020_07_perovskites_v0.9
 $ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
+Creation of Si primitive cell structure in `verdi shell`.
+```python
+alat = 5.4
+unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
+structure = StructureData(cell=unit_cell)
+structure.append_atom(position=(alat/4., alat/4., alat/4.), symbols="Si")
+structure.append_atom(position=(0., 0., 0.), symbols="Si")
+structure.store()
+```
+
 # Known problems of the tutorial material above (2020_Intro_Week)
 
 ## Known problems of Sec. 1
