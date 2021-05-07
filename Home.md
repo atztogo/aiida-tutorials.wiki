@@ -183,7 +183,9 @@ def import_cod_cif(filename):
     structure.store()
     return structure
 
-print([import_code_cif(fname) for fname in ("1000043.cif", "9008997.cif", "9008845.cif")])
+import_cod_cif("1000043.cif")
+import_cod_cif("9008997.cif")
+import_cod_cif("9008845.cif")
 ```
 ## Known problems of Sec. 7
 
