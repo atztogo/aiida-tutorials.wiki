@@ -209,4 +209,18 @@ kpoints = KpointsData()
 kpoints.set_kpoints_mesh([2, 2, 2])
 ```
 
-
+`computer.yml`
+```yaml
+---
+description: "localhost"
+label: "localhost"
+hostname: "localhost"
+transport: local
+scheduler: "direct"
+work_dir: "/home/max/.aiida_run"
+mpirun_command: "mpirun -np {tot_num_mpiprocs}"
+mpiprocs_per_machine: "2"
+shebang: "#!/bin/bash"
+prepend_text: " "
+append_text: " "
+```
