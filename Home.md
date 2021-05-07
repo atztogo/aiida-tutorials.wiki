@@ -7,9 +7,14 @@ AiiDA virtual hands-on tutorial in 2021 Spring
 
 # Hands-on materials
 
-We will use the following materials:
+## Tutorial text
 * https://aiida-tutorials.readthedocs.io/en/latest/pages/2020_Intro_Week/index.html
+
+## Quantum mobile
 * https://quantum-mobile.readthedocs.io/en/latest/releases/versions/21.05.1.html
+
+How to setup Quantum mobile is found here,
+* https://atztogo.github.io/AiiDA-tutorial-Japan-2021-Spring/quantum-mobile-setup.html
 
 # Quick setup to run Sec.5 and later
 
