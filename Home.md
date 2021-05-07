@@ -242,3 +242,7 @@ computer: "localhost"
 prepend_text: "ulimit -s unlimited"
 append_text: " "
 ```
+
+```shell
+$ verdi code setup --config code.yml
+```
