@@ -186,7 +186,7 @@ structure_Al = import_cod_cif("9008460.cif")
 
 ## Known problems of Sec. 6
 Calculation crashes at the following step:
-```
+```python
 results = run(
     PwBandStructureWorkChain,
     code=code,
@@ -194,7 +194,7 @@ results = run(
 )
 ```
 This is due to a bug (version inconsistency with other packages) of `aiida-quantumespresso`. To solve this issue,
-```
+```shell
 $ pip install git+https://github.com/aiidateam/aiida-quantumespresso@develop
 $ reentry scan
 ```
