@@ -166,7 +166,9 @@ from aiida.engine import calcfunction
 ```
 ## Known problems of Sec. 6
 
-Behind proxy, `CodDbImporter` doesn't work. Instead download cif files:
+### Behind proxy, `CodDbImporter` doesn't work.
+
+Instead download cif files:
 ```shell
 $ wget http://www.crystallography.net/cod/9008460.cif
 ```
@@ -184,8 +186,8 @@ def import_cod_cif(filename):
 structure_Al = import_cod_cif("9008460.cif")
 ```
 
-## Known problems of Sec. 6
-Calculation crashes at the following step:
+### Calculation crashes at the following step:
+
 ```python
 results = run(
     PwBandStructureWorkChain,
