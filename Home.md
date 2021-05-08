@@ -203,10 +203,6 @@ $ reentry scan
 
 ## Known problems of Sec. 7
 
-## Known problems of Sec. 8
-
-## Known problems of Sec. 9
-
 
 # Quick setup to run Sec.5 and later
 
