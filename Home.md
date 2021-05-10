@@ -61,7 +61,7 @@ https_proxy=https://your.proxy.server:8888/
 ```
 2. Download the file and import it
 ```shell
-$ wget verdi import https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
+$ wget https://object.cscs.ch/v1/AUTH_b1d80408b3d340db9f03d373bbde5c1e/marvel-vms/tutorials/aiida_tutorial_2020_07_perovskites_v0.9.aiida
 $ verdi import aiida_tutorial_2020_07_perovskites_v0.9.aiida
 ```
 
