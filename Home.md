@@ -73,6 +73,7 @@ $ verdi data structure list
 If Si structure doesn't exist in database, it means the step "Defining a structure and storing it in the database" was forgotten to be performed in Sec. 2.3.4.2, which is
 
 ```python
+StructureData = DataFactory('structure')
 alat = 5.4
 unit_cell = [[alat/2, alat/2, 0.], [alat/2, 0., alat/2], [0., alat/2, alat/2]]
 structure = StructureData(cell=unit_cell)
