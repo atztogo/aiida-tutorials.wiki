@@ -207,6 +207,23 @@ export HTTPS_PROXY=foo.bar
 export HTTP_PROXY=foo.bar
 ```
 
+If above `pip install git+https:...` doesn't work, then
+```
+cd codes
+git clone https://github.com/aiidateam/aiida-quantumespresso.git
+cd aiida-quantumespresso
+pip install -e .
+reentry scan
+```
+You can check if the installation was succeeded or not by
+```
+$ pip list
+...
+aiida-quantumespresso           3.4.1     /home/max/codes/aiida-quantumespresso
+...
+```
+You see not only the version, but also the location of files cloned from github.
+
 ## Known problems of Sec. 7
 
 
