@@ -201,6 +201,12 @@ $ pip install git+https://github.com/aiidateam/aiida-quantumespresso@develop
 $ reentry scan
 ```
 
+You can write proxy setting for pip in `~/.bashrc`:
+```
+export HTTPS_PROXY=foo.bar
+export HTTP_PROXY=foo.bar
+```
+
 ## Known problems of Sec. 7
 
 
